@@ -1,6 +1,6 @@
 # CSS Mini Project
 
-A small CSS learning assignment created while practising frontend web development as part of the Sigma 12 course.
+A small CSS learning assignment created while practising frontend web development as part of learning.
 
 ## About the Project
 
