@@ -2,6 +2,10 @@
 
 A small CSS learning assignment created while practising frontend web development as part of learning.
 
+## Live Demo
+
+[View Live Website](https://satkaran-singh.github.io/CSS-Mini-Project/)
+
 ## About the Project
 
 This project features a sidebar navigation menu with a background image, navigation links, social media icons, and hover effects.
